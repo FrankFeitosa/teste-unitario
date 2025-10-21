@@ -35,7 +35,7 @@ describe('UsersService', () => {
 
    // Testes individuais
   // Aqui definimos os testes individuais para cada funcionalidade do UsersService
-  it('deve chamar todos os usuários', async () => {
+  it('deve listar todos os usuários', async () => {
     const users = [
       {id:'1', name: 'Teste', email: 'teste@mail.com'},
       {id:'2', name: 'Teste2', email: 'teste2@mail.com'},
